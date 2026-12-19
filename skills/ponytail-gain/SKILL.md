@@ -1,5 +1,10 @@
 ---
 name: ponytail-gain
+slug: user-dacbf710-ponytail-gain
+displayName: Ponytail Gain 收益展示
+version: 1.0.0
+summary: 展示 ponytail 在基准测试中实测节省的代码量、成本与速度（只读展示）
+license: MIT
 description: >
   Show ponytail's measured savings (code, cost, speed) from the benchmark.
   One-shot display. Use for /ponytail-gain, "what does ponytail save",

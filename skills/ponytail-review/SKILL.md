@@ -1,5 +1,10 @@
 ---
 name: ponytail-review
+slug: user-dacbf710-ponytail-review
+displayName: Ponytail Review 变更评审
+version: 1.0.0
+summary: 变更质量评审：逻辑、安全、真实负载、测试、速度与每一行是否必要，读上下文而非只看 diff
+license: MIT
 description: >
   Quality review of a change: is the logic right, is it safe, does it hold
   under real load, is risky code tested, is it fast enough, and is every line

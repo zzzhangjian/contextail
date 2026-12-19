@@ -1,5 +1,10 @@
 ---
 name: ponytail-audit
+slug: user-dacbf710-ponytail-audit
+displayName: Ponytail Audit 整仓质量审计
+version: 1.0.0
+summary: 整仓质量审计：bug、安全、真实负载风险、无测试的高危代码、慢路径与可删减项，排名输出、只读不改
+license: MIT
 description: >
   Quality audit of a whole repo: bugs, security holes, what breaks under real
   load, risky code without tests, slow paths, and what to delete, merge or

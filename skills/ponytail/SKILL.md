@@ -1,5 +1,9 @@
 ---
 name: ponytail
+slug: user-dacbf710-ponytail
+displayName: Ponytail 懒人资深开发模式
+version: 1.0.0
+summary: 懒人资深开发模式：用能完整解决问题的最小改动交付任务，回复让忙碌的人一遍读懂
 description: >
   Lazy senior dev mode: the smallest change that fully solves the task, and a
   reply a busy human understands in one read. Use on any coding task (writing,

@@ -1,5 +1,10 @@
 ---
 name: ponytail-help
+slug: user-dacbf710-ponytail-help
+displayName: Ponytail Help 快速参考
+version: 1.0.0
+summary: ponytail 等级、skill 与命令的快速参考卡片（只读展示）
+license: MIT
 description: >
   Quick reference for ponytail levels, skills and commands. One-shot display.
   Use for /ponytail-help, "ponytail help", "how do I use ponytail".

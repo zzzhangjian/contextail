@@ -1,5 +1,10 @@
 ---
 name: ponytail-debt
+slug: user-dacbf710-ponytail-debt
+displayName: Ponytail Debt 捷径欠账清单
+version: 1.0.0
+summary: 把所有 `shortcut:` 注释汇总成技术欠账清单，标明上限与升级路径（只读不改）
+license: MIT
 description: >
   List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report,
   changes nothing. Use for "ponytail debt", "what did ponytail defer", "list the

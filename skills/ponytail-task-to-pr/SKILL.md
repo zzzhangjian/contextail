@@ -1,5 +1,10 @@
 ---
 name: ponytail-task-to-pr
+slug: user-dacbf710-ponytail-task-to-pr
+displayName: Ponytail Task to PR 任务到PR
+version: 1.0.0
+summary: 把任务做到干净的已评审 PR：worktree、分支、代码、测试、PR 与最多 10 轮评审修复循环
+license: MIT
 description: >
   Turns a task into a GitHub PR, then reviews and fixes it until nothing is
   left: worktree, branch, code, tests, PR, and up to 10 review rounds, each
